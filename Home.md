@@ -2,5 +2,7 @@
 
 ## OpenGL Tutorial Collection
 
+- https://www.opengl.org/sdk/docs/man4/
+- https://www.khronos.org/developers/reference-cards/
 - http://www.swiftless.com/opengl4tuts.html
 - http://www.g-truc.net/project-0026.html#menu
