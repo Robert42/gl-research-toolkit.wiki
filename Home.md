@@ -17,4 +17,4 @@
 
 # PBR
 
-- http://www.frostbite.com/connect/#moving-frostbite-to-pbr
+- http://www.frostbite.com/connect/#moving-frostbite-to-pbr  [direct-link](http://www.frostbite.com/2014/11/moving-frostbite-to-pbr/)
