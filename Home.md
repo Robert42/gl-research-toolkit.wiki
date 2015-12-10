@@ -15,6 +15,10 @@
     - http://stackoverflow.com/questions/22137571/c-opengl-array-of-coordinates-to-draw-lines-borders-and-filled-rectangles/22137653#22137653
     - https://www.opengl.org/wiki/Vertex_Specification
 
+# Maxwell
+
+- http://blog.icare3d.org/
+
 # PBR
 
 - http://www.frostbite.com/connect/#moving-frostbite-to-pbr  [direct-link](http://www.frostbite.com/2014/11/moving-frostbite-to-pbr/)
