@@ -15,7 +15,6 @@
     - http://stackoverflow.com/questions/22137571/c-opengl-array-of-coordinates-to-draw-lines-borders-and-filled-rectangles/22137653#22137653
     - https://www.opengl.org/wiki/Vertex_Specification
 - https://developer.nvidia.com/Vulkan
-    - on-demand.gputechconf.com/siggraph/2015/presentation/SIG1501-Piers-Daniell.pdf
 
 # Maxwell
 
