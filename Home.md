@@ -11,6 +11,7 @@
 - http://www.slideshare.net/Mark_Kilgard/opengl-45-update-for-nvidia-gpus
 - http://www.slideshare.net/tlorach/opengl-nvidia-commandlistapproaching-zerodriveroverhead?next_slideshow=1  http://on-demand.gputechconf.com/siggraph/2015/presentation/SIG1512-Tristan-Lorach.pdf
     - http://on-demand.gputechconf.com/siggraph/2014/presentation/SG4117-OpenGL-Scene-Rendering-Techniques.pdf
+- http://developer.download.nvidia.com/opengl/specs/GL_NV_command_list.txt
 - glBindVertexBuffer
     - http://stackoverflow.com/questions/22137571/c-opengl-array-of-coordinates-to-draw-lines-borders-and-filled-rectangles/22137653#22137653
     - https://www.opengl.org/wiki/Vertex_Specification
