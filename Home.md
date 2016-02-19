@@ -3,6 +3,7 @@
 ## OpenGL Tutorial Collection
 
 - http://learnopengl.com/
+- http://github.prideout.net/modern-opengl-prezo/
 - https://www.opengl.org/sdk/docs/man4/
 - https://www.khronos.org/developers/reference-cards/
 - http://www.swiftless.com/opengl4tuts.html
