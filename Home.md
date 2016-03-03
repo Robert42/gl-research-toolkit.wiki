@@ -13,6 +13,7 @@
 - [OpenGL like Vulkan ](https://developer.nvidia.com/opengl-vulkan)
     - **http://on-demand.gputechconf.com/gtc/2015/presentation/S5135-Christoph-Kubisch-Pierre-Boudier.pdf**
     - http://developer.download.nvidia.com/opengl/specs/GL_NV_command_list.txt
+    - https://www.opengl.org/registry/specs/NV/bindless_texture.txt
     - **http://www.slideshare.net/tlorach/opengl-nvidia-commandlistapproaching-zerodriveroverhead?next_slideshow=1  http://on-demand.gputechconf.com/siggraph/2015/presentation/SIG1512-Tristan-Lorach.pdf**
     - http://de.slideshare.net/CassEveritt/approaching-zero-driver-overhead
 - glBindVertexBuffer
